@@ -1,2 +1,3 @@
 - [Home](https://github.com/uccmen/mastering-scala/wiki/Home)
 - [Basics](https://github.com/uccmen/mastering-scala/wiki/Basics)
+- [Unified Types](https://github.com/uccmen/mastering-scala/wiki/Unified-Types)
