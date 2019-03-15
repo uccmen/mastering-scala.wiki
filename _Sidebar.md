@@ -1,2 +1,2 @@
-- [Introduction](https://github.com/uccmen/mastering-scala/wiki/Introduction)
+- [Home](https://github.com/uccmen/mastering-scala/wiki/Home)
 - [Basics](https://github.com/uccmen/mastering-scala/wiki/Basics)
