@@ -1,1 +1,2 @@
 - [Introduction](https://github.com/uccmen/mastering-scala/wiki/Introduction)
+- [Basics](https://github.com/uccmen/mastering-scala/wiki/Basics)
