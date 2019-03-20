@@ -12,3 +12,12 @@ val x: Long = 987654321
 val y: Float = x  // 9.8765434E8
 val z: Long = y  // Does not conform
 ```
+
+## Nothing & Null
+`Nothing`
+- Common use to signal non-termination e.g. thrown exception, program exit, or an infinite loop.
+- does not evaluate to a value
+
+`Null`
+- has value `null`.
+- advised to never use in Scala code.
